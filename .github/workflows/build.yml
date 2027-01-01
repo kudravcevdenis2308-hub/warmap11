@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o cheatmenu-project.zip
+      - run: sed -i 's/PLAYER_BLOCK_/BLOCK_/g' src/main/java/cheatmenu/CheatMenu.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
